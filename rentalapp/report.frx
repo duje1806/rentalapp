@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="06/26/2023 17:17:43" ReportInfo.Modified="06/29/2023 14:59:10" ReportInfo.CreatorVersion="2023.2.0.0">
+  <Dictionary>
+    <MsSqlDataConnection Name="Connection" ConnectionString="rijcmlqJUrEa/KIcQqhhcfnlqC6PKK8MheP9IEu4gFWCPXnWzFgLjPP39mqhm6WKckRi90qfWFHDc7eZn2VVrd1T5h+hSkzxKWpojGQEYvuz5VDTXfLYdq/EG+AMxrrehkDmgR/8YewqUip6BOYITnUzge/aiQoUpsDynvKZWC5XiRviTRWsCoic7PPYDVCakVgpSLMoSJAuNXa4AXPyMLrWLe+tNBm7dgOIxaapJ6//k/wyOPYMySywYF9o8AZKtVknAPH">
+      <TableDataSource Name="Table" DataType="System.Int32" Enabled="true" TableName="Table">
+        <Column Name="Id" DataType="System.Int32"/>
+        <Column Name="Uname" DataType="System.String"/>
+        <Column Name="Upass" DataType="System.String"/>
+      </TableDataSource>
+    </MsSqlDataConnection>
+    <MsSqlDataConnection Name="Connection1" ConnectionString="rijcmlqJUrEa/KIcQqhhcfnlqC6PKK8MheP9IEu4gFWCPXnWzFgLjPP39mqhm6WKckRi90qiSBC3Ph5e6Vp0N3sOxvdI+RfEvw/5UZnlc+Uv8oR9oX4VAoJ4sta2CYXBWBRFhlX2Zlkv9PiD5LWwVWNzACBQpbFymv125/M0w0f8Vm1VUMTuvbGEARyMHjbh72AvuACiBMMAjJfqRvxMS0pDxtLWkK91brCajT/4gjkNDzFAbbynye2KKx7e9bUNYPi4/XI">
+      <TableDataSource Name="Table1" DataType="System.Int32" Enabled="true" TableName="Table">
+        <Column Name="Id" DataType="System.Int32"/>
+        <Column Name="Uname" DataType="System.String"/>
+        <Column Name="Upass" DataType="System.String"/>
+      </TableDataSource>
+      <TableDataSource Name="Korisnici" DataType="System.Int32" Enabled="true" TableName="Korisnici">
+        <Column Name="Id" DataType="System.Int32"/>
+        <Column Name="Uname" DataType="System.String"/>
+        <Column Name="Pass" DataType="System.String"/>
+      </TableDataSource>
+      <TableDataSource Name="Auti" DataType="System.Int32" Enabled="true" TableName="Auti">
+        <Column Name="BlobSadrzaj" DataType="System.Byte[]" BindableControl="Picture"/>
+        <Column Name="Cijena" DataType="System.String"/>
+        <Column Name="Dostupnost" DataType="System.String"/>
+        <Column Name="Godina Proizvodnje" DataType="System.Int32"/>
+        <Column Name="Marka" DataType="System.String"/>
+        <Column Name="Model" DataType="System.String"/>
+        <Column Name="Registracija" DataType="System.String"/>
+      </TableDataSource>
+      <TableDataSource Name="RentTabla" DataType="System.Int32" Enabled="true" TableName="RentTabla">
+        <Column Name="AutoReg" DataType="System.String"/>
+        <Column Name="CijenaRenta" DataType="System.Int32"/>
+        <Column Name="DatumRenta" DataType="System.DateTime"/>
+        <Column Name="DatumVracanja" DataType="System.DateTime"/>
+        <Column Name="ImeKupca" DataType="System.String"/>
+        <Column Name="RentId" DataType="System.Int32"/>
+      </TableDataSource>
+      <TableDataSource Name="Customers" DataType="System.Int32" Enabled="true" TableName="Customers">
+        <Column Name="CustId" DataType="System.Int32"/>
+        <Column Name="CustName" DataType="System.String"/>
+        <Column Name="CustAdd" DataType="System.String"/>
+        <Column Name="Broj" DataType="System.String"/>
+      </TableDataSource>
+      <TableDataSource Name="VracanjeTabla" DataType="System.Int32" Enabled="true" TableName="VracanjeTabla">
+        <Column Name="ReturnId" DataType="System.Int32"/>
+        <Column Name="RegAuta" DataType="System.String"/>
+        <Column Name="ImeKupca" DataType="System.String"/>
+        <Column Name="DatumVracanja" DataType="System.DateTime"/>
+        <Column Name="Kasnjenje" DataType="System.String"/>
+        <Column Name="Taksa" DataType="System.Int32"/>
+      </TableDataSource>
+    </MsSqlDataConnection>
+  </Dictionary>
+  <ReportPage Name="Page1" RawPaperSize="9" Watermark.Font="Arial, 60pt" LastPageSource="15" FirstPageSource="15" Duplex="Simplex">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="94.5"/>
+    <PageHeaderBand Name="PageHeader1" Top="98.5" Width="718.2" Height="85.05">
+      <TextObject Name="Text7" Left="160.65" Top="9.45" Width="415.8" Height="66.15" Text="Ponuda automobila" Font="Arial, 28pt, style=Bold"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="187.55" Width="718.2" Height="103.95" DataSource="Auti">
+      <PictureObject Name="Picture1" Left="9.45" Top="18.9" Width="75.6" Height="75.6" DataColumn="Auti.BlobSadrzaj"/>
+      <TextObject Name="Text1" Left="94.5" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Cijena]" Font="Arial, 10pt"/>
+      <TextObject Name="Text2" Left="198.45" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Dostupnost]" Font="Arial, 10pt"/>
+      <TextObject Name="Text3" Left="302.4" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Godina Proizvodnje]" Font="Arial, 10pt"/>
+      <TextObject Name="Text4" Left="406.35" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Marka]" Font="Arial, 10pt"/>
+      <TextObject Name="Text5" Left="510.3" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Registracija]" Font="Arial, 10pt"/>
+      <TextObject Name="Text6" Left="614.25" Top="18.9" Width="94.5" Height="18.9" Text="[Auti.Model]" Font="Arial, 10pt"/>
+    </DataBand>
+    <PageFooterBand Name="PageFooter1" Top="295.5" Width="718.2"/>
+  </ReportPage>
+</Report>
